@@ -1,0 +1,44 @@
+site_name: UniversiTools Scheduler Guide
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      primary: indigo
+      toggle: {icon: material/brightness-4, name: Light mode}
+plugins:
+  - search
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - attr_list
+  - md_in_html
+nav:
+  - Home: README.md
+  - "Overview and navigation": 01-overview.md
+  - "Glossary": 02-glossary.md
+  - "End-to-end order of work": 03-workflow-order.md
+  - "Course Section Forecast (Forecasting & Instructor Assignment)": 04-course-section-forecast.md
+  - "Course Scheduling": 05-course-scheduling.md
+  - "Classroom Scheduling": 06-classroom-scheduling.md
+  - "Exam Scheduling": 07-exam-scheduling.md
+  - "Common Time Locator": 08-common-time-locator.md
+  - "Event Booking": 09-event-booking.md
+  - "Compressed Schedule": 10-compressed-schedule.md
+  - "Workflow": 11-workflow.md
+  - "Administrative prerequisites (1–24)": 12-administrative.md
+  - "Security: profiles, users and login history": 13-security.md
+  - "Reporting and Dashboard": 14-reporting-dashboard.md
+  - "Technical notes from the page code": 15-technical-notes.md
